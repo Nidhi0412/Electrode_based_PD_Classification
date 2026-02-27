@@ -1,0 +1,16 @@
+# Environment and cache
+.env
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Large files
+*.h5
+*.keras
+*.tiff
+training_history.json
+
+# Data
+**/Classifications_data/
+**/Electrode_classifier/
